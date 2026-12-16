@@ -58,13 +58,14 @@ a { color: var(--accent); }
 .hero { position: relative; min-height: min(92vh, 820px); display: flex; align-items: flex-end; color: #fff; overflow: hidden; background: var(--dark); }
 .hero-media {
   position: absolute; inset: 0;
-  background: linear-gradient(180deg, rgba(20,16,12,.55) 0%, rgba(20,16,12,.25) 40%, rgba(20,16,12,.8) 100%),
-              url("https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=1800&q=70") center 60% / cover no-repeat;
+  background: linear-gradient(90deg, rgba(20,16,12,.92) 0%, rgba(20,16,12,.75) 38%, rgba(20,16,12,.2) 75%, rgba(20,16,12,.1) 100%),
+              linear-gradient(180deg, rgba(20,16,12,.5) 0%, transparent 25%),
+              url("https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=1800&q=70") 85% 50% / cover no-repeat;
   transform: scale(1.04);
   animation: settle 1.6s var(--ease) forwards;
 }
 @keyframes settle { to { transform: scale(1); } }
-.hero-content { position: relative; padding-bottom: 96px; padding-top: 140px; }
+.hero-content { position: relative; width: 100%; padding-bottom: 96px; padding-top: 140px; }
 .hero .kicker { color: #f3c6a7; }
 .hero h1 { font-size: clamp(3rem, 8vw, 5.6rem); font-weight: 400; max-width: 12ch; }
 .hero-lede { margin-top: 20px; font-size: 1.2rem; max-width: 34rem; color: rgba(255,255,255,.88); }
@@ -93,7 +94,7 @@ a { color: var(--accent); }
 .dish { background: var(--bg); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); transition: transform .3s var(--ease), box-shadow .3s var(--ease), opacity .3s ease; }
 .dish:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -20px rgba(29,26,23,.35); }
 .dish[hidden] { display: none; }
-.dish img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .6s var(--ease); }
+.dish img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .6s var(--ease); }
 .dish:hover img { transform: scale(1.04); }
 .dish-body { padding: 20px 22px 22px; }
 .dish-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
@@ -170,6 +171,8 @@ input:focus, select:focus { outline: none; border-color: var(--accent); box-shad
   .site-nav .btn { margin-top: 16px; width: 100%; }
 
   .hero { min-height: 88vh; }
+  .hero-media { background-position: 0 0, 0 0, 70% 50%; }
+  .hero-media { background-image: linear-gradient(180deg, rgba(20,16,12,.45) 0%, rgba(20,16,12,.55) 45%, rgba(20,16,12,.92) 100%), linear-gradient(transparent, transparent), url("https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=1000&q=70"); }
   .hero-content { padding-bottom: 64px; }
   .section { padding: 72px 0; }
   .dishes { grid-template-columns: 1fr; }
