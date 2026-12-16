@@ -1,152 +1,251 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurant Template | Best Dining Experience | Restaurant Name</title>
-    <meta name="description" content="Experience the best dining experience at Restaurant Name. View our menu, promotions, and customer reviews.">
-    <link rel="stylesheet" href="style.css">
-    <script src="main.js"></script>
-  </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nandan's – Kitchen &amp; Table</title>
+  <meta name="description" content="Nandan's is a neighbourhood kitchen serving small plates, wood-fired pizza and slow-cooked mains. View the menu and book a table.">
+  <meta name="theme-color" content="#1d1a17">
+  <meta property="og:title" content="Nandan's – Kitchen &amp; Table">
+  <meta property="og:description" content="Small plates, wood-fired pizza and slow-cooked mains.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1655979284091-eea0e93405ee?auto=format&fit=crop&w=1200&q=70">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
 <body>
-  <header>
-      <div class="logo">
-        <img src="https://images.unsplash.com/photo-1572025416011-70c242d3918f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=687&q=80" alt="Restaurant logo">
-        <h1>Nandan's Restaurant</h1>
-      </div>
-      <div class="nav-bar">
-        <nav>
-          <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#menu">Menu</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#reservation" class="book-a-table">Book a table</a></li>
-  
-          </ul>
-        </nav>
-      </div>
-      
-   
-   
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Nandan's<span>Kitchen &amp; Table</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li><a class="btn btn-small" href="#reserve">Book a table</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
-  <main>
-    <section id="hero">
-      <div class="hero-content">
-          <h1>Welcome to my website</h1>
-          <p>This is the hero section with an image.</p>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="wrap hero-content">
+        <p class="kicker">Open Tuesday – Sunday</p>
+        <h1>Honest food,<br>cooked slowly.</h1>
+        <p class="hero-lede">Small plates, wood-fired pizza and slow-cooked mains, made from scratch every day in an open kitchen.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#reserve">Book a table</a>
+          <a class="btn btn-ghost" href="#menu">See the menu</a>
+        </div>
       </div>
-    </section> 
-    <section id="about">
-      <h2>About Us</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p></section>
-    <section id="menu">
-    <h2>Our Menu</h2>
-    <div class="menu-items">
-    <div class="menu-item">
-      <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1974&q=80" alt="Paper sushi rolls">
-      <h2>Paper Sushi Rolls</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-      <span>$12.99</span>
-    </div>
-    <div class="menu-item">
-      <img src="https://images.unsplash.com/photo-1604152135912-04a022e23696?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=774&q=80" alt="Soup">
-      <h2>Soup</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-      <span>$10.99</span>
-    </div>
-    <div class="menu-item">
-      <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1160&q=80" alt="Pasta">
-      <h2>Pasta</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-      <span>$9.99</span>
-    </div>
-    <div class="menu-item">
-      <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80" alt="Pizza">
-      <h2>Pizza</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-      <span>$11.99</span>
-    </div>
-    <div class="menu-item">
-      <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=960&q=80" alt="Tacos">
-      <h2>Tacos</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-      <span>$8.99</span>
-    </div>
-    <div class="menu-item">
-      <img src="https://images.unsplash.com/photo-1655979284091-eea0e93405ee?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2670&q=80" alt="Menu Item 6">
-      <h2>Naan Bread</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-      <span>$3.99</span>
-    </div>
-    <div class="menu-item">
-      <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1292&q=80" alt="Noodles">
-      <h2>Noodles</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-      <span>$3.99</span>
-    </div>
-    <div class="menu-item">
-      <img src="https://images.unsplash.com/photo-1551782450-17144efb9c50?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1738&q=80" alt="Burger">
-      <h2>Burger and Fries</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-      <span>$3.99</span>
-    </div>
-    <div class="menu-item">
-      <img src="https://images.unsplash.com/photo-1561804558-fcfafc5a963e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80" alt="Cheese Cake">
-      <h2>Cheese Cake</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-      <span>$3.99</span>
-    </div>
-    </div>
-  </section>
-    <section id="reservation">
-      <form id="reservation-form">
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required>
-        
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required>
-
-        <label for="date-time">Date and Time:</label>
-        <input type="datetime-local" id="date-time" name="date-time" required>
-        
-        <label for="number-of-people">Number of People:</label>
-        <input type="number" id="number-of-people" name="number-of-people" min="1" max="10" required>
-
-        <button type="submit">Submit</button>
-      </form>
     </section>
-    
-  </main>  
 
+    <section class="section about" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <p class="kicker">Our kitchen</p>
+          <h2>A neighbourhood table, not a production line.</h2>
+        </div>
+        <div class="about-copy">
+          <p>We cook a short menu and change it with the seasons. Breads are baked in-house, sauces are built from stock we make ourselves, and nothing is rushed out of the pass.</p>
+          <p>Come for a quick bowl of noodles at lunch, or settle in for a long dinner with friends. Either way, we'd like you to leave feeling looked after.</p>
+          <dl class="facts">
+            <div><dt>Seats</dt><dd>48</dd></div>
+            <div><dt>Menu</dt><dd>Seasonal</dd></div>
+            <div><dt>Bread</dt><dd>Baked daily</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
 
-  <footer>
-    <div class="footer-left">
-      <p>123 Main Street<br>City, State ZIP</p>
-    </div>
+    <section class="section menu" id="menu">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">The menu</p>
+          <h2>What we're cooking</h2>
+        </div>
 
-    <div class="footer-center">
-      <p>Phone: 123-456-7890<br>Email: info@restaurant.com</p>
-    </div>
+        <div class="tabs" role="tablist" aria-label="Menu categories">
+          <button role="tab" aria-selected="true" data-filter="all">All</button>
+          <button role="tab" aria-selected="false" data-filter="small">Small plates</button>
+          <button role="tab" aria-selected="false" data-filter="mains">Mains</button>
+          <button role="tab" aria-selected="false" data-filter="sweet">Dessert</button>
+        </div>
 
-    <div class="footer-right">
-      <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Menu</a></li>
-        <li><a href="#">Contact</a></li>
-        <li><a href="#">Book a table</a></li>
+        <ul class="dishes">
+          <li class="dish" data-cat="small">
+            <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?auto=format&fit=crop&w=640&q=70" alt="Rice paper rolls on a plate" loading="lazy" width="640" height="480">
+            <div class="dish-body">
+              <div class="dish-top"><h3>Rice Paper Rolls</h3><span class="price">$12</span></div>
+              <p>Fresh herbs, crunchy vegetables and prawns, with a peanut and lime dipping sauce.</p>
+              <span class="tag">Fresh</span>
+            </div>
+          </li>
+          <li class="dish" data-cat="small">
+            <img src="https://images.unsplash.com/photo-1604152135912-04a022e23696?auto=format&fit=crop&w=640&q=70" alt="Bowl of soup" loading="lazy" width="640" height="480">
+            <div class="dish-body">
+              <div class="dish-top"><h3>Soup of the Day</h3><span class="price">$9</span></div>
+              <p>Ask your server. Always made from our own stock and served with warm bread.</p>
+              <span class="tag">Vegetarian option</span>
+            </div>
+          </li>
+          <li class="dish" data-cat="small">
+            <img src="https://images.unsplash.com/photo-1655979284091-eea0e93405ee?auto=format&fit=crop&w=640&q=70" alt="Naan bread" loading="lazy" width="640" height="480">
+            <div class="dish-body">
+              <div class="dish-top"><h3>Garlic Naan</h3><span class="price">$5</span></div>
+              <p>Baked to order in a very hot oven, brushed with garlic butter and coriander.</p>
+              <span class="tag">Vegetarian</span>
+            </div>
+          </li>
+          <li class="dish" data-cat="small">
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=640&q=70" alt="Tacos" loading="lazy" width="640" height="480">
+            <div class="dish-body">
+              <div class="dish-top"><h3>Street Tacos</h3><span class="price">$11</span></div>
+              <p>Three soft tortillas with charred chicken, pickled onion and green salsa.</p>
+              <span class="tag">Spicy</span>
+            </div>
+          </li>
+          <li class="dish" data-cat="mains">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=640&q=70" alt="Pasta" loading="lazy" width="640" height="480">
+            <div class="dish-body">
+              <div class="dish-top"><h3>Tomato &amp; Basil Pasta</h3><span class="price">$16</span></div>
+              <p>Fresh pasta in a slow-cooked tomato sauce, finished with basil and parmesan.</p>
+              <span class="tag">Vegetarian</span>
+            </div>
+          </li>
+          <li class="dish" data-cat="mains">
+            <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=640&q=70" alt="Pizza" loading="lazy" width="640" height="480">
+            <div class="dish-body">
+              <div class="dish-top"><h3>Wood-fired Pizza</h3><span class="price">$18</span></div>
+              <p>A 48-hour dough with mozzarella, tomato and whatever's best at the market this week.</p>
+              <span class="tag">House favourite</span>
+            </div>
+          </li>
+          <li class="dish" data-cat="mains">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=640&q=70" alt="Noodles" loading="lazy" width="640" height="480">
+            <div class="dish-body">
+              <div class="dish-top"><h3>Wok-fried Noodles</h3><span class="price">$15</span></div>
+              <p>Hand-pulled noodles tossed with greens, chilli oil and soy. Add chicken or tofu.</p>
+              <span class="tag">Spicy</span>
+            </div>
+          </li>
+          <li class="dish" data-cat="mains">
+            <img src="https://images.unsplash.com/photo-1551782450-17144efb9c50?auto=format&fit=crop&w=640&q=70" alt="Burger and fries" loading="lazy" width="640" height="480">
+            <div class="dish-body">
+              <div class="dish-top"><h3>Burger &amp; Fries</h3><span class="price">$17</span></div>
+              <p>Grass-fed beef, aged cheddar and house pickles in a toasted brioche bun.</p>
+              <span class="tag">House favourite</span>
+            </div>
+          </li>
+          <li class="dish" data-cat="sweet">
+            <img src="https://images.unsplash.com/photo-1561804558-fcfafc5a963e?auto=format&fit=crop&w=640&q=70" alt="Cheesecake" loading="lazy" width="640" height="480">
+            <div class="dish-body">
+              <div class="dish-top"><h3>Baked Cheesecake</h3><span class="price">$9</span></div>
+              <p>Creamy and not too sweet, on a buttery biscuit base with seasonal fruit.</p>
+              <span class="tag">Vegetarian</span>
+            </div>
+          </li>
+        </ul>
+        <p class="note">Please tell us about any allergies when you order.</p>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit">
+      <div class="wrap visit-grid">
+        <div>
+          <p class="kicker">Visit us</p>
+          <h2>Hours &amp; location</h2>
+          <table class="hours">
+            <tbody>
+              <tr><th scope="row">Monday</th><td>Closed</td></tr>
+              <tr><th scope="row">Tuesday – Thursday</th><td>12:00 – 22:00</td></tr>
+              <tr><th scope="row">Friday – Saturday</th><td>12:00 – 23:00</td></tr>
+              <tr><th scope="row">Sunday</th><td>12:00 – 21:00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="visit-card" id="contact">
+          <h3>Find us</h3>
+          <p>123 Main Street<br>City, State ZIP</p>
+          <h3>Get in touch</h3>
+          <p><a href="tel:+11234567890">123-456-7890</a><br><a href="mailto:info@restaurant.com">info@restaurant.com</a></p>
+          <p class="muted">Walk-ins welcome. For groups of 7 or more, please call us.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reserve" id="reserve">
+      <div class="wrap reserve-grid">
+        <div>
+          <p class="kicker">Reservations</p>
+          <h2>Book a table</h2>
+          <p class="muted">Pick a time and we'll hold your table for 15 minutes.</p>
+        </div>
+        <form id="reservation-form" class="form" novalidate>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" required>
+            <span class="error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <span class="error" aria-live="polite"></span>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="date">Date</label>
+              <input id="date" name="date" type="date" required>
+              <span class="error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="time">Time</label>
+              <select id="time" name="time" required>
+                <option value="">Choose…</option>
+                <option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option>
+                <option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option>
+                <option>20:00</option><option>20:30</option><option>21:00</option>
+              </select>
+              <span class="error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests" required>
+                <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn" type="submit">Request booking</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <p class="demo-note">Demo site: booking requests are not sent anywhere.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a class="brand" href="#top">Nandan's<span>Kitchen &amp; Table</span></a>
+        <p class="muted">123 Main Street, City, State ZIP</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#reserve">Book a table</a></li>
       </ul>
-
-      <div class="social-media">
-        <p>Follow us on social media:</p>
-
-        <img src="path/to/facebook-logo.png" alt="Facebook Logo">
-        <img src="path/to/twitter-logo.png" alt="Twitter Logo">
-        </div>
-        </div>
-        </footer>
+      <p class="muted small">© <span id="year">2026</span> Nandan's. A demo project by <a href="https://raghuvardhan.github.io">Raghuvardhan Karanam</a>. Photos from Unsplash.</p>
+    </div>
+  </footer>
 </body>
 </html>
-
-  
